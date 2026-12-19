@@ -1,0 +1,661 @@
+{
+  "@@locale": "fr",
+  "commonAppTitle": "GoCitCan",
+  "commonCancel": "Annuler",
+  "commonSave": "Enregistrer",
+  "commonContinue": "Continuer",
+  "commonReset": "Réinitialiser",
+  "commonBack": "Retour",
+  "commonLoading": "Chargement...",
+  "commonError": "Une erreur est survenue.",
+  "commonTimeSensitiveBadge": "Question d'actualité",
+  "commonExplanationTitle": "Explication",
+  "commonProvinceUnspecified": "Non précisée",
+  "commonComingSoon": "Bientôt disponible",
+  "commonQuestionsCount": "{count} questions",
+  "@commonQuestionsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeTitle": "Préparation à l'examen",
+  "homeSubtitle": "Citoyenneté canadienne",
+  "homeWelcomeTitle": "Bienvenue !",
+  "homeWelcomeSubtitle": "Choisissez votre langue et votre province ou territoire pour commencer.",
+  "homePoolSummary": "Banque active : {count} questions",
+  "@homePoolSummary": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homePracticeTitle": "Pratique par thème",
+  "homePracticeSubtitle": "Révisez les 9 thèmes à votre rythme",
+  "homeExamTitle": "Examen blanc",
+  "homeExamSubtitle": "20 questions · 45 min · 75 % requis",
+  "homeStatsTitle": "Statistiques",
+  "homeStatsSubtitle": "Suivez votre progression",
+  "homeReviewTitle": "Révision des erreurs",
+  "homeReviewSubtitle": "{count} question(s) à revoir",
+  "@homeReviewSubtitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeReviewEmptySubtitle": "Aucune erreur à revoir",
+  "homeSettingsTitle": "Réglages",
+  "homeSettingsSubtitle": "Langue, province et apparence",
+  "settingsTitle": "Réglages",
+  "settingsLanguageLabel": "Langue",
+  "settingsLanguageFr": "Français",
+  "settingsLanguageEn": "Anglais",
+  "settingsProvinceLabel": "Province ou territoire",
+  "settingsProvinceHelper": "Inclut les questions spécifiques à votre province ou territoire.",
+  "settingsThemeLabel": "Apparence",
+  "settingsThemeSystem": "Système",
+  "settingsThemeLight": "Clair",
+  "settingsThemeDark": "Sombre",
+  "settingsMunicipalLabel": "Questions municipales",
+  "settingsMunicipalHelper": "Inclure les rares questions municipales dans les séries.",
+  "settingsResetProgressTitle": "Réinitialiser la progression",
+  "settingsResetProgressSubtitle": "Effacer toutes les statistiques et l'historique des examens.",
+  "settingsResetConfirmTitle": "Réinitialiser la progression ?",
+  "settingsResetConfirmBody": "Cette action supprimera définitivement vos statistiques et votre historique d'examens blancs.",
+  "settingsResetDone": "Progression réinitialisée.",
+  "practiceTitle": "Mode pratique",
+  "practiceOptionsTitle": "Options de la série",
+  "practiceQuestionCountLabel": "Nombre de questions",
+  "practiceCountAll": "Toutes",
+  "practiceCountAllWithTotal": "Toutes ({count})",
+  "@practiceCountAllWithTotal": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practicePrioritizeLabel": "Questions jamais vues ou ratées d'abord",
+  "practicePrioritizeHelper": "Privilégie les questions non maîtrisées dans le tirage.",
+  "practiceErrorsOnlyLabel": "Uniquement mes erreurs",
+  "practiceErrorsOnlyHelper": "{count} question(s) à corriger dans votre banque.",
+  "@practiceErrorsOnlyHelper": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceErrorsOnlyEmpty": "Aucune erreur à réviser pour le moment.",
+  "practiceThemesTitle": "Choisir un thème",
+  "practiceAllThemes": "Tous les thèmes",
+  "practiceThemeHistoire": "Histoire",
+  "practiceThemeGouvernement": "Gouvernement",
+  "practiceThemeDroits": "Droits et responsabilités",
+  "practiceThemeJustice": "Système de justice",
+  "practiceThemeGeographie": "Géographie",
+  "practiceThemeSymboles": "Symboles canadiens",
+  "practiceThemeEconomie": "Économie",
+  "practiceThemeIdentite": "Identité canadienne",
+  "practiceThemeProvince": "Province / Territoire",
+  "practiceMasteredPercent": "{percent} % maîtrisé",
+  "@practiceMasteredPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceErrorsCount": "{count} erreur(s)",
+  "@practiceErrorsCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceStartButton": "Commencer ({count})",
+  "@practiceStartButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceNoQuestionsAvailable": "Aucune question disponible avec ces critères.",
+  "practiceQuizTitle": "Pratique",
+  "practiceQuizErrorsTitle": "Révision des erreurs",
+  "practiceQuestionProgress": "Question {current} / {total}",
+  "@practiceQuestionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceCurrentScore": "Score : {score} / {answered}",
+  "@practiceCurrentScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "answered": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceFeedbackCorrect": "Bonne réponse !",
+  "practiceFeedbackWrong": "Mauvaise réponse",
+  "practiceNextButton": "Suivant",
+  "practiceFinishButton": "Voir le récapitulatif",
+  "practiceEmptyErrorsTitle": "Aucune erreur à réviser !",
+  "practiceEmptyErrorsSubtitle": "Vous n'avez aucune question ratée dans votre banque actuelle.",
+  "practiceSummaryTitle": "Fin de la série",
+  "practiceSummaryScore": "{score} / {total} ({percent} %)",
+  "@practiceSummaryScore": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSummaryMissedTitle": "Questions ratées ({count})",
+  "@practiceSummaryMissedTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceSummaryCorrectAnswer": "Bonne réponse : {answer}",
+  "@practiceSummaryCorrectAnswer": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceSummaryYourAnswer": "Votre réponse : {answer}",
+  "@practiceSummaryYourAnswer": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceRetryMissedButton": "Refaire les ratées ({count})",
+  "@practiceRetryMissedButton": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examTitle": "Examen blanc",
+  "examIntroTitle": "Examen blanc officiel",
+  "examIntroSubtitle": "Testez vos connaissances dans les conditions réelles de l'examen de citoyenneté canadienne.",
+  "examRulesTitle": "Règles de l'examen",
+  "examRuleQuestions": "20 questions tirées au hasard",
+  "examRuleDuration": "45 minutes chronométrées",
+  "examRulePass": "15 bonnes réponses requises (75 %)",
+  "examRuleNoFeedback": "Aucune correction pendant l'examen",
+  "examProvinceLabel": "Province / Territoire pour le tirage",
+  "examProvinceUnspecifiedHint": "Aucune province sélectionnée : seules les questions nationales seront incluses.",
+  "examOpenSettings": "Choisir dans les réglages",
+  "examPoolInfo": "{count} questions disponibles dans votre banque",
+  "@examPoolInfo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examStartButton": "Commencer l'examen",
+  "examNoQuestions": "Aucune question disponible pour démarrer l'examen.",
+  "examQuestionProgress": "Question {current} / {total}",
+  "@examQuestionProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examAnsweredProgress": "{answered} / {total} répondues",
+  "@examAnsweredProgress": {
+    "placeholders": {
+      "answered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examFlagQuestion": "Marquer",
+  "examUnflagQuestion": "Marquée",
+  "examPreviousButton": "Précédent",
+  "examNextButton": "Suivant",
+  "examFinishButton": "Terminer",
+  "examFinishConfirmTitle": "Terminer l'examen ?",
+  "examFinishConfirmBody": "Il vous reste {count} question(s) sans réponse. Les questions sans réponse compteront comme fausses.",
+  "@examFinishConfirmBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examFinishConfirmAction": "Terminer quand même",
+  "examExitConfirmTitle": "Quitter l'examen ?",
+  "examExitConfirmBody": "Votre examen en cours sera annulé et ne sera pas enregistré.",
+  "examExitConfirmAction": "Quitter",
+  "examGridLegendAnswered": "Répondue",
+  "examGridLegendUnanswered": "Non répondue",
+  "examGridLegendFlagged": "Marquée",
+  "examResultTitle": "Résultat de l'examen",
+  "examResultPassed": "Examen réussi !",
+  "examResultFailed": "Examen non réussi",
+  "examResultTimedOut": "Temps écoulé",
+  "examResultScoreLabel": "Score",
+  "examResultTimeUsedLabel": "Temps utilisé",
+  "examResultPassThreshold": "Seuil de réussite : 75 % (15/20)",
+  "examResultReviewTitle": "Correction détaillée",
+  "examResultStatusCorrect": "Correct",
+  "examResultStatusIncorrect": "Incorrect",
+  "examResultStatusUnanswered": "Sans réponse",
+  "examResultNewExamButton": "Nouvel examen",
+  "examResultHomeButton": "Accueil",
+  "examResultEmpty": "Aucun résultat d'examen disponible.",
+  "statsTitle": "Statistiques",
+  "statsEmptyTitle": "Aucune activité pour le moment",
+  "statsEmptySubtitle": "Répondez à des questions en mode pratique ou passez un examen blanc pour suivre votre progression ici.",
+  "statsOverviewSection": "Vue d'ensemble",
+  "statsQuestionsSeenLabel": "Questions vues",
+  "statsQuestionsSeenValue": "{seen} / {total}",
+  "@statsQuestionsSeenValue": {
+    "placeholders": {
+      "seen": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "statsGlobalAccuracyLabel": "Taux de réussite",
+  "statsGlobalAccuracyDetail": "{correct} / {answered} réponses exactes",
+  "@statsGlobalAccuracyDetail": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "answered": {
+        "type": "int"
+      }
+    }
+  },
+  "statsThemeMasterySection": "Maîtrise par thème",
+  "statsThemeSeenDetail": "{seen} / {total} vues",
+  "@statsThemeSeenDetail": {
+    "placeholders": {
+      "seen": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "statsNoAnswerYet": "Non commencé",
+  "statsExamHistorySection": "Historique des examens blancs",
+  "statsExamEmpty": "Aucun examen blanc passé pour le moment.",
+  "statsExamChartTitle": "Évolution des derniers scores",
+  "statsExamPassThreshold": "Seuil de réussite : 75 %",
+  "statsExamScoreValue": "{score} / {total} ({percent} %)",
+  "@statsExamScoreValue": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "statsExamDurationMinutes": "{minutes} min",
+  "@statsExamDurationMinutes": {
+    "placeholders": {
+      "minutes": {
+        "type": "int"
+      }
+    }
+  },
+  "statsExamPassed": "Réussi",
+  "statsExamFailed": "Échoué",
+  "statsThemeHistoire": "Histoire",
+  "statsThemeGouvernement": "Gouvernement",
+  "statsThemeDroits": "Droits et responsabilités",
+  "statsThemeJustice": "Système de justice",
+  "statsThemeGeographie": "Géographie",
+  "statsThemeSymboles": "Symboles canadiens",
+  "statsThemeEconomie": "Économie",
+  "statsThemeIdentite": "Identité canadienne",
+  "statsThemeProvince": "Province ou territoire",
+  "reviewTitle": "Révision des erreurs",
+  "reviewEmptyTitle": "Aucune erreur à réviser",
+  "reviewEmptySubtitle": "Bravo ! Vous n'avez aucune question en erreur en attente de révision.",
+  "reviewHeaderCount": "{count} question(s) à revoir",
+  "@reviewHeaderCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewFilterAll": "Tous ({count})",
+  "@reviewFilterAll": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewFilterTheme": "{theme} ({count})",
+  "@reviewFilterTheme": {
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewPracticeButton": "S'entraîner sur ces questions",
+  "reviewTapToInspect": "Toucher pour voir la réponse et l'explication",
+  "reviewDetailTitle": "Correction de la question",
+  "reviewNoExplanation": "Aucune explication supplémentaire disponible pour cette question.",
+  "reviewClose": "Fermer",
+  "reviewQuizTitle": "Entraînement ciblé",
+  "reviewQuizProgress": "Question {current} / {total}",
+  "@reviewQuizProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "reviewQuizCorrectFeedback": "Bonne réponse ! Cette question sort de votre liste d'erreurs.",
+  "reviewQuizWrongFeedback": "Réponse incorrecte. Elle reste dans votre liste à réviser.",
+  "reviewQuizNext": "Question suivante",
+  "reviewQuizFinish": "Terminer",
+  "reviewQuizCompletedSnack": "Série terminée : {correct} / {total} corrigée(s).",
+  "@reviewQuizCompletedSnack": {
+    "placeholders": {
+      "correct": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeStreak": "{count, plural, =1{1 jour de suite} other{{count} jours de suite}}",
+  "@homeStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeMasteryPercent": "{percent} %",
+  "@homeMasteryPercent": {
+    "placeholders": {
+      "percent": {
+        "type": "int"
+      }
+    }
+  },
+  "homeMasteryLabel": "maîtrisé",
+  "homeMasteryDetail": "{mastered} questions sur {total}.",
+  "@homeMasteryDetail": {
+    "placeholders": {
+      "mastered": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "homeStartTitle": "Commencer",
+  "homeContinueTitle": "Continuer",
+  "homeContinueSubtitle": "{theme}, {count} questions",
+  "@homeContinueSubtitle": {
+    "placeholders": {
+      "theme": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "homeExamPill": "20 questions en 45 min",
+  "homeReviewPillTitle": "Mes erreurs",
+  "homeThemesHint": "Touchez un thème pour vous entraîner",
+  "homeMascotSemantics": "Mascotte castor",
+  "homeMascotStreakZeroTitle": "0 jour de suite",
+  "homeMascotStreakZeroSubtitle": "Répondez à une question pour lancer votre série.",
+  "homeMascotStreakSubtitle": "Belle régularité ! Continuez votre élan aujourd'hui.",
+  "practiceCloseTooltip": "Quitter la série",
+  "practiceWrongNote": "Cette question est ajoutée à vos erreurs.",
+  "practiceCorrectNote": "Bien joué, continuez comme ça.",
+  "settingsFeedbackSection": "Retour et animations",
+  "settingsAnimationsLabel": "Animations",
+  "settingsAnimationsHelper": "Effets visuels et transitions pendant l'entraînement.",
+  "settingsSoundsLabel": "Sons",
+  "settingsSoundsHelper": "Effets sonores lors des réponses et réussites.",
+  "settingsHapticsLabel": "Vibrations",
+  "settingsHapticsHelper": "Retour haptique léger au toucher et à la correction.",
+  "practiceFeedbackGreat1": "Bien joué !",
+  "practiceFeedbackGreat2": "Exact !",
+  "practiceFeedbackGreat3": "Parfait !",
+  "practiceFeedbackGreat4": "Bravo !",
+  "practiceFeedbackGreat5": "Impeccable !",
+  "practiceBannerCorrectAnswer": "La bonne réponse : {answer}",
+  "@practiceBannerCorrectAnswer": {
+    "placeholders": {
+      "answer": {
+        "type": "String"
+      }
+    }
+  },
+  "practiceStreakSemantics": "{count} bonnes réponses d'affilée",
+  "@practiceStreakSemantics": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultEncouragement": "Continuez vos révisions : consultez la correction ci-dessous pour cibler vos points à travailler.",
+  "examResultThresholdGaugeLabel": "Seuil de réussite : {pass}/{total}",
+  "@examResultThresholdGaugeLabel": {
+    "placeholders": {
+      "pass": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceBeaverStart": "C'est parti pour {count} questions !",
+  "@practiceBeaverStart": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceBeaverIdle1": "Question {number} sur {total}. Prenez votre temps.",
+  "@practiceBeaverIdle1": {
+    "placeholders": {
+      "number": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceBeaverIdle2": "Lisez bien chaque réponse avant de choisir.",
+  "practiceBeaverLast": "Dernière question, finissez en beauté !",
+  "practiceBeaverMilestoneTitle": "{count} d'affilée !",
+  "@practiceBeaverMilestoneTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceBeaverMilestoneBody": "Belle lancée, continuez comme ça.",
+  "practiceBeaverStreakBody": "{count} bonnes réponses de suite.",
+  "@practiceBeaverStreakBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceBeaverWrongTitle": "Presque.",
+  "practiceBeaverWrongBody": "La bonne réponse est indiquée en bas.",
+  "practiceBeaverStreakLostTitle": "La série de {count} s'arrête.",
+  "@practiceBeaverStreakLostTitle": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceBeaverStreakLostBody": "Pas grave, on repart !",
+  "practiceBeaverWrongAgainTitle": "Pas de panique.",
+  "practiceBeaverWrongAgainBody": "Prenez le temps de lire l'explication.",
+  "resultBeaverPerfectTitle": "Sans faute !",
+  "practiceResultPerfectBody": "{total} bonnes réponses sur {total}, rien à revoir. Le vrai examen n'a qu'à bien se tenir.",
+  "@practiceResultPerfectBody": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceResultGreatTitle": "Très bien !",
+  "practiceResultKeepGoingTitle": "On s'accroche !",
+  "practiceResultBestStreak": "Meilleure série : {count} d'affilée.",
+  "@practiceResultBestStreak": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceResultReview": "{count, plural, =1{Il reste 1 question à revoir.} other{Il reste {count} questions à revoir.}}",
+  "@practiceResultReview": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "practiceResultRetryHint": "{count, plural, =1{1 question à retravailler : réessayez-la tout de suite avec le bouton en bas.} other{{count} questions à retravailler : réessayez-les tout de suite avec le bouton en bas.}}",
+  "@practiceResultRetryHint": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultBeaverPerfectBody": "{total} sur {total}. Le vrai examen n'a qu'à bien se tenir.",
+  "@examResultBeaverPerfectBody": {
+    "placeholders": {
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultBeaverPassedTitle": "Réussi !",
+  "examResultBeaverPassedBody": "{score} sur {total}, il en fallait {pass}. Continuez comme ça jusqu'au jour J.",
+  "@examResultBeaverPassedBody": {
+    "placeholders": {
+      "score": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      },
+      "pass": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultBeaverJustTitle": "Réussi, de justesse !",
+  "examResultBeaverJustBody": "Pile le minimum requis. Un autre examen blanc pour prendre de la marge ?",
+  "examResultBeaverCloseTitle": "Si près du but !",
+  "examResultBeaverCloseBody": "{count, plural, =1{Il manquait une seule bonne réponse. La correction ci-dessous montre laquelle revoir.} other{Il manquait {count} bonnes réponses. La correction ci-dessous montre lesquelles revoir.}}",
+  "@examResultBeaverCloseBody": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "examResultBeaverFailedTitle": "Pas encore.",
+  "reportButtonTooltip": "Signaler un problème avec cette question",
+  "reportButtonTooltipDone": "Question déjà signalée",
+  "reportSheetTitle": "Signaler un problème",
+  "reportSheetQuestionId": "Question n° {id}",
+  "@reportSheetQuestionId": {
+    "placeholders": {
+      "id": {
+        "type": "int"
+      }
+    }
+  },
+  "reportSheetAlreadyReported": "Vous avez déjà signalé cette question. Vous pouvez ajouter un autre signalement.",
+  "reportSheetCategoryLabel": "Quel est le problème ?",
+  "reportCategoryWrongAnswer": "Réponse incorrecte",
+  "reportCategoryWrongExplanation": "Explication erronée",
+  "reportCategoryTypoTranslation": "Faute ou traduction",
+  "reportCategoryOutdated": "Information périmée",
+  "reportCategoryOther": "Autre",
+  "reportSheetCommentLabel": "Précisions (facultatif)",
+  "reportSheetCommentHint": "Ex. : la bonne réponse est…, source…",
+  "reportSheetPrivacy": "Seuls la question, votre réponse, votre commentaire, la langue, la province et la version de l'app sont envoyés.",
+  "reportSheetSend": "Envoyer",
+  "reportThanksSent": "Merci ! Votre signalement a été envoyé.",
+  "reportThanksQueued": "Merci ! Votre signalement sera envoyé dès que vous serez connecté."
+}

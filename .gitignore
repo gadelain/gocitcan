@@ -1,0 +1,50 @@
+# Fichiers décompressés des APK analysés (volumineux, non versionnés)
+extraction/*/raw/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+build/
+coverage/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Android
+android/.gradle/
+android/local.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+*.jks
+key.properties
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+ios/Flutter/ephemeral/
+**/xcuserdata/
+
+# Divers
+.DS_Store
+*.log
+
+# Source EPUB (non versionnée)
+*.epub
+
+# Banque de questions (non versionnée)
+/data/questions_merged.json
+/data/corrections.json
+/data/merge_report.md
+/questions.json
+/corrections_fr_propositions.json
+/corrections_fr_propositions.md
+
+/backup/

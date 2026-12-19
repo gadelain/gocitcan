@@ -1,0 +1,28 @@
+# Relais des signalements de questions : app GoCitCan -> issues GitHub privées.
+# Déploiement : `npx wrangler secret put GITHUB_TOKEN` puis `npx wrangler deploy`.
+name = "gocitcan-feedback"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# URL publique sur le domaine northpush.ca (zone Cloudflare du même compte).
+# L'adresse *.workers.dev est désactivée pour ne pas exposer le nom du compte.
+workers_dev = false
+routes = [
+  { pattern = "gocitcan-feedback.northpush.ca", custom_domain = true },
+]
+
+[vars]
+# Dépôt privé qui reçoit les issues.
+GITHUB_REPO = "gadelain/gocitcan-feedback"
+
+# 5 signalements par minute et par adresse IP (par point de présence Cloudflare).
+[[ratelimits]]
+name = "REPORT_LIMITER"
+namespace_id = "4201"
+
+  [ratelimits.simple]
+  limit = 5
+  period = 60
+
+# Secret à définir avec `npx wrangler secret put GITHUB_TOKEN` :
+# token GitHub « fine-grained » limité au dépôt ci-dessus, permission Issues en écriture.
